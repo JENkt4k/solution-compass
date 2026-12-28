@@ -2,6 +2,10 @@
 
 SolutionCompass is a lightweight, offline-capable decision support app for navigating from **Problem -> Pattern -> Tool/Algorithm**. It combines a searchable reference catalog with a guided wizard that recommends likely solution areas and explains why they matched.
 
+## Product North Star and Technology Atlas
+
+The goal is **problem-first engineering decision support**, not simply growing a software catalog. The owner reaffirmed this direction on 2026-12-27. See the [product north star](docs/vision/README.md), [technology atlas](docs/vision/technology-atlas.md), [premium engineering roles and technologies](docs/vision/premium-engineering.md), [implementation roadmap](docs/vision/implementation-roadmap.md), and [design dialogue record](docs/vision/session-notes-2026-12-27.md). These documents guide future development; the existing MVP shipping requirements below still apply.
+
 ## Status
 
 MVP+ is functional and deployable on GitHub Pages.
